@@ -1,0 +1,10 @@
+# ModelSim generated files
+work/
+transcript
+*.wlf
+*.cr.mti
+*.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
